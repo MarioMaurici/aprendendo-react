@@ -1,0 +1,16 @@
+.selected{
+    border-radius: 8px;
+    background-color: transparent;
+    border:1px solid #4A4949;
+    font-size: 16px;
+    line-height: 120%;
+    color: #FFFFFF;
+    padding: 8px 16px;
+    outline: none;
+}
+
+.selected option {
+  background-color: #212121;  /* Funciona */
+  color: #FFFFFF;           /* Funciona */
+  border: none;
+}
